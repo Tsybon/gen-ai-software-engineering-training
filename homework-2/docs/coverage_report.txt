@@ -1,0 +1,14 @@
+--------- coverage: platform darwin, python 3.12.11-final-0 ----------
+Name                    Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------
+src/app/classifier.py      36      0      6      0   100%
+src/app/importers.py       86      0     32      1    99%   67->69
+src/app/main.py           116      0     22      1    99%   175->177
+src/app/models.py          90      0      0      0   100%
+src/app/store.py           19      0      0      0   100%
+-------------------------------------------------------------------
+TOTAL                     347      0     60      2    99%
+Coverage HTML written to dir docs/coverage
+
+Required test coverage of 85.0% reached. Total coverage: 99.51%
+96 passed, 1 warning in 7.37s
