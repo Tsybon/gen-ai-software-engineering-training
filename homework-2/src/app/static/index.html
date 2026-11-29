@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Support Desk</h1>
+    <div class="actions">
+      <button id="btn-import" class="secondary">Import file</button>
+      <button id="btn-new">New ticket</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="filters" aria-label="Filters">
+      <label>Category
+        <select id="f-category" data-filter="category"><option value="">All</option></select>
+      </label>
+      <label>Priority
+        <select id="f-priority" data-filter="priority"><option value="">All</option></select>
+      </label>
+      <label>Status
+        <select id="f-status" data-filter="status"><option value="">All</option></select>
+      </label>
+      <button id="btn-reset" class="link">Reset</button>
+      <span id="count" class="count" aria-live="polite"></span>
+    </section>
+
+    <section aria-label="Tickets">
+      <table class="tickets">
+        <thead>
+          <tr><th>Subject</th><th>Customer</th><th>Category</th><th>Priority</th><th>Status</th><th>Created</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" class="empty" hidden>No tickets match. Create one or import a file.</p>
+    </section>
+  </main>
+
+  <!-- Create / edit form -->
+  <dialog id="dlg-form" aria-labelledby="form-title">
+    <form id="ticket-form" novalidate>
+      <h2 id="form-title">New ticket</h2>
+      <div class="grid">
+        <label>Customer ID<input name="customer_id" required maxlength="100"><small class="err"></small></label>
+        <label>Customer name<input name="customer_name" required maxlength="200"><small class="err"></small></label>
+        <label class="wide">Customer email<input name="customer_email" type="email" required><small class="err"></small></label>
+        <label class="wide">Subject<input name="subject" required maxlength="200"><small class="err"></small></label>
+        <label class="wide">Description<textarea name="description" required minlength="10" maxlength="2000" rows="4"></textarea><small class="err"></small></label>
+        <label>Category<select name="category"></select></label>
+        <label>Priority<select name="priority"></select></label>
+        <label>Status<select name="status"></select></label>
+        <label>Assigned to<input name="assigned_to" maxlength="100"></label>
+        <label class="wide">Tags (comma separated)<input name="tags"></label>
+        <label>Source<select name="source"></select></label>
+        <label>Device<select name="device_type"><option value="">—</option></select></label>
+        <label class="wide">Browser<input name="browser" maxlength="200"></label>
+        <label class="wide check" id="auto-wrap"><input type="checkbox" name="auto_classify" checked> Auto-classify on create</label>
+      </div>
+      <div class="dlg-actions">
+        <button type="button" class="secondary" data-close>Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Details -->
+  <dialog id="dlg-details" aria-labelledby="d-subject">
+    <article>
+      <h2 id="d-subject"></h2>
+      <p id="d-badges" class="badges"></p>
+      <p id="d-description" class="desc"></p>
+      <dl id="d-fields" class="fields"></dl>
+      <h3>Classification</h3>
+      <div id="d-classification" class="classification"></div>
+      <div class="dlg-actions">
+        <button type="button" class="danger" id="btn-delete">Delete</button>
+        <span class="spacer"></span>
+        <button type="button" class="secondary" data-close>Close</button>
+        <button type="button" class="secondary" id="btn-edit">Edit</button>
+        <button type="button" id="btn-classify">Auto-classify</button>
+      </div>
+    </article>
+  </dialog>
+
+  <!-- Import -->
+  <dialog id="dlg-import" aria-labelledby="import-title">
+    <form id="import-form">
+      <h2 id="import-title">Import tickets</h2>
+      <p class="hint">CSV, JSON or XML, up to 5 MB.</p>
+      <input type="file" name="file" accept=".csv,.json,.xml" required>
+      <label class="check"><input type="checkbox" name="auto_classify" checked> Auto-classify imported tickets</label>
+      <div id="import-result" class="import-result" hidden></div>
+      <div class="dlg-actions">
+        <button type="button" class="secondary" data-close>Close</button>
+        <button type="submit">Upload</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

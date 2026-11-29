@@ -1,0 +1,106 @@
+[
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "david.0@example.com",
+    "customer_name": "David Brown",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "not-an-email",
+    "customer_name": "David Brown",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "david.0@example.com",
+    "customer_name": "David Brown",
+    "subject": "Can't access my account",
+    "description": "too short",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "david.0@example.com",
+    "customer_name": "David Brown",
+    "subject": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "david.0@example.com",
+    "customer_name": "David Brown",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    },
+    "priority": "super-urgent"
+  },
+  {
+    "customer_id": "CUST-9000",
+    "customer_email": "david.0@example.com",
+    "customer_name": "David Brown",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    },
+    "category": "unknown_category"
+  }
+]
