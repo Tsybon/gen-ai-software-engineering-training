@@ -111,3 +111,15 @@ Low-risk display rules get only contract tests.
 | Reconciliation with the processor | Detects orphan or mismatched cards | E27. FR-030. Task C-3 |
 | Test-first and traceability | Every requirement maps to a test and a task | constitution VII. `tasks.md` traceability table. §7 |
 | Spec-driven development with an AI agent | Agent works from explicit rules, not guesses | `agents.md`. `.claude/CLAUDE.md`. Section 2 of this README |
+
+## 5. Screenshots
+
+Rendered views of the key sections, in [`docs/screenshots/`](docs/screenshots/):
+
+| File | Shows |
+|------|-------|
+| [`01-mid-level-objectives.png`](docs/screenshots/01-mid-level-objectives.png) | `specification.md` §3: objectives mapped to requirements and verification |
+| [`02-performance-targets.png`](docs/screenshots/02-performance-targets.png) | `specification.md` §4.5: assumed targets with reasons |
+| [`03-edge-cases.png`](docs/screenshots/03-edge-cases.png) | `specification.md` §6: 28 edge cases with audit effect |
+| [`04-analyze-findings.png`](docs/screenshots/04-analyze-findings.png) | Spec Kit `analyze` findings and their status |
+| [`05-process-pipeline.png`](docs/screenshots/05-process-pipeline.png) | How the package was made, step by step |
