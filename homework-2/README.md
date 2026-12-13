@@ -1,5 +1,6 @@
 # 🎧 Homework 2: Intelligent Customer Support System
 
+> **Student Name**: Сергій Цибульник
 > **AI Tools Used**: Claude Code (Claude Opus 5.5 as the main agent; Sonnet 5.5 and Haiku 5.5 as sub-agents for documentation), claude-mem (memory plugin)
 
 A customer-support ticket system. It imports tickets from CSV, JSON and XML files, assigns a category and priority automatically using keyword rules, and comes with a responsive web UI for support agents.
