@@ -1,6 +1,6 @@
 # 🏦 Homework 1: Banking Transactions API — AI Engineering Observatory
 
-> **Student Name**: Tsybon (GitHub)
+> **Student Name**: Serhii Tsybulnik (GitHub: Tsybon)
 > **Date Submitted**: 2026-11-24
 > **AI Tools Used**: Claude Code (Claude Opus 5.5), OpenAI Codex CLI 0.167.1 (GPT-6.1 Sol)
 
