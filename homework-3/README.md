@@ -1,6 +1,6 @@
 # Homework 3: Specification-Driven Design, Virtual Cards
 
-> **Student Name**: Tsybon (GitHub)
+> **Student Name**: Serhii Tsybulnik (GitHub: Tsybon)
 > **Feature**: virtual card lifecycle for retail bank customers
 > **Deliverable type**: documents only, no application code
 
