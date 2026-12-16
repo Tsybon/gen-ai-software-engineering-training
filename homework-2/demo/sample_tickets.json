@@ -1,0 +1,326 @@
+[
+  {
+    "customer_id": "CUST-2000",
+    "customer_email": "olena.0@example.com",
+    "customer_name": "Olena Koval",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "new",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2001",
+    "customer_email": "john.1@example.com",
+    "customer_name": "John Smith",
+    "subject": "2FA code not arriving",
+    "description": "The two-factor code never arrives by SMS so I cannot sign in. Important for my work.",
+    "status": "resolved",
+    "tags": [
+      "new-customer",
+      "mobile-app"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2002",
+    "customer_email": "david.2@example.com",
+    "customer_name": "David Brown",
+    "subject": "Locked out after update",
+    "description": "I am locked out of the account since yesterday, authentication fails every time.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2003",
+    "customer_email": "taras.3@example.com",
+    "customer_name": "Taras Bondar",
+    "subject": "App crashes on startup",
+    "description": "The desktop app crashes with an error right after the splash screen. Blocking our team.",
+    "status": "waiting_customer",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer",
+      "web"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-2004",
+    "customer_email": "maria.4@example.com",
+    "customer_name": "Maria Shevchenko",
+    "subject": "Dashboard timeout",
+    "description": "The reports dashboard is very slow and ends with a timeout error most of the time.",
+    "status": "in_progress",
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2005",
+    "customer_email": "iryna.5@example.com",
+    "customer_name": "Iryna Tkachenko",
+    "subject": "Production down",
+    "description": "Our production down since 10:00, API returns 500 error for every request. Critical!",
+    "status": "new",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "web"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2006",
+    "customer_email": "david.6@example.com",
+    "customer_name": "David Brown",
+    "subject": "Refund request",
+    "description": "I was charged twice for the March subscription, please refund the duplicate payment.",
+    "status": "new",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "mobile-app",
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2007",
+    "customer_email": "iryna.7@example.com",
+    "customer_name": "Iryna Tkachenko",
+    "subject": "Invoice missing VAT",
+    "description": "The invoice for last month has no VAT number, please send a corrected invoice ASAP.",
+    "status": "resolved",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "mobile-app",
+      "web"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2008",
+    "customer_email": "john.8@example.com",
+    "customer_name": "John Smith",
+    "subject": "Pricing question",
+    "description": "What is the price difference between plans? Need a receipt for each billing period.",
+    "status": "in_progress",
+    "assigned_to": "agent.bohdan",
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2009",
+    "customer_email": "anna.9@example.com",
+    "customer_name": "Anna Lee",
+    "subject": "Dark mode suggestion",
+    "description": "Suggestion: it would be great to have a dark mode. Would be nice for night shifts.",
+    "status": "in_progress",
+    "assigned_to": "agent.bohdan",
+    "tags": [
+      "web",
+      "mobile-app"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Firefox 133",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2010",
+    "customer_email": "iryna.10@example.com",
+    "customer_name": "Iryna Tkachenko",
+    "subject": "Export to Excel",
+    "description": "Feature request: please add support for exporting reports to Excel format.",
+    "status": "in_progress",
+    "assigned_to": "agent.bohdan",
+    "tags": [
+      "vip",
+      "eu"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Firefox 133",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2011",
+    "customer_email": "ivan.11@example.com",
+    "customer_name": "Ivan Petrenko",
+    "subject": "Bulk edit enhancement",
+    "description": "An enhancement idea: improve the bulk edit screen so we can change many records.",
+    "status": "new",
+    "assigned_to": "agent.bohdan",
+    "tags": [
+      "vip",
+      "eu"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Firefox 133",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2012",
+    "customer_email": "ivan.12@example.com",
+    "customer_name": "Ivan Petrenko",
+    "subject": "Bug: totals wrong",
+    "description": "Bug in totals. Steps to reproduce: open cart, add 3 items. Expected 30, actual 27.",
+    "status": "resolved",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2013",
+    "customer_email": "olena.13@example.com",
+    "customer_name": "Olena Koval",
+    "subject": "Regression in search",
+    "description": "Regression since v2.3: search returns nothing. Steps to reproduce: type any name.",
+    "status": "new",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "new-customer"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-2014",
+    "customer_email": "ivan.14@example.com",
+    "customer_name": "Ivan Petrenko",
+    "subject": "Cosmetic typo on page",
+    "description": "Minor cosmetic issue: there is a typo in the footer text on the about page.",
+    "status": "new",
+    "tags": [],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2015",
+    "customer_email": "maria.15@example.com",
+    "customer_name": "Maria Shevchenko",
+    "subject": "Security concern",
+    "description": "I noticed a security problem: the password is visible in the URL after login.",
+    "status": "new",
+    "assigned_to": "agent.bohdan",
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2016",
+    "customer_email": "mark.16@example.com",
+    "customer_name": "Mark Davis",
+    "subject": "General feedback",
+    "description": "Thank you for the quick help last week, your team was very friendly and kind.",
+    "status": "new",
+    "tags": [],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2017",
+    "customer_email": "mark.17@example.com",
+    "customer_name": "Mark Davis",
+    "subject": "Question about office hours",
+    "description": "When is your support team available on weekends and public holidays?",
+    "status": "new",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "mobile-app"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-2018",
+    "customer_email": "iryna.18@example.com",
+    "customer_name": "Iryna Tkachenko",
+    "subject": "Can't access my account",
+    "description": "I can't access my account after the password reset, login keeps failing.",
+    "status": "resolved",
+    "assigned_to": "agent.bohdan",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-2019",
+    "customer_email": "maria.19@example.com",
+    "customer_name": "Maria Shevchenko",
+    "subject": "2FA code not arriving",
+    "description": "The two-factor code never arrives by SMS so I cannot sign in. Important for my work.",
+    "status": "waiting_customer",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  }
+]

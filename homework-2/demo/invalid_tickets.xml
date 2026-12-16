@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>david.0@example.com</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>not-an-email</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>david.0@example.com</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>too short</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>david.0@example.com</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>david.0@example.com</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+    <priority>super-urgent</priority>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9000</customer_id>
+    <customer_email>david.0@example.com</customer_email>
+    <customer_name>David Brown</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+    <category>unknown_category</category>
+  </ticket>
+</tickets>

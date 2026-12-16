@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-3000</customer_id>
+    <customer_email>john.0@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3001</customer_id>
+    <customer_email>mark.1@example.com</customer_email>
+    <customer_name>Mark Davis</customer_name>
+    <subject>2FA code not arriving</subject>
+    <description>The two-factor code never arrives by SMS so I cannot sign in. Important for my work.</description>
+    <status>new</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3002</customer_id>
+    <customer_email>john.2@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Locked out after update</subject>
+    <description>I am locked out of the account since yesterday, authentication fails every time.</description>
+    <status>new</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags><tag>web</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3003</customer_id>
+    <customer_email>maria.3@example.com</customer_email>
+    <customer_name>Maria Shevchenko</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The desktop app crashes with an error right after the splash screen. Blocking our team.</description>
+    <status>new</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3004</customer_id>
+    <customer_email>olena.4@example.com</customer_email>
+    <customer_name>Olena Koval</customer_name>
+    <subject>Dashboard timeout</subject>
+    <description>The reports dashboard is very slow and ends with a timeout error most of the time.</description>
+    <status>new</status>
+    <tags><tag>vip</tag><tag>eu</tag></tags>
+    <metadata><source>web_form</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3005</customer_id>
+    <customer_email>mark.5@example.com</customer_email>
+    <customer_name>Mark Davis</customer_name>
+    <subject>Production down</subject>
+    <description>Our production down since 10:00, API returns 500 error for every request. Critical!</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags><tag>mobile-app</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3006</customer_id>
+    <customer_email>taras.6@example.com</customer_email>
+    <customer_name>Taras Bondar</customer_name>
+    <subject>Refund request</subject>
+    <description>I was charged twice for the March subscription, please refund the duplicate payment.</description>
+    <status>new</status>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Firefox 133</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3007</customer_id>
+    <customer_email>sofia.7@example.com</customer_email>
+    <customer_name>Sofia Melnyk</customer_name>
+    <subject>Invoice missing VAT</subject>
+    <description>The invoice for last month has no VAT number, please send a corrected invoice ASAP.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>mobile-app</tag><tag>eu</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3008</customer_id>
+    <customer_email>john.8@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Pricing question</subject>
+    <description>What is the price difference between plans? Need a receipt for each billing period.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Firefox 133</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3009</customer_id>
+    <customer_email>taras.9@example.com</customer_email>
+    <customer_name>Taras Bondar</customer_name>
+    <subject>Dark mode suggestion</subject>
+    <description>Suggestion: it would be great to have a dark mode. Would be nice for night shifts.</description>
+    <status>resolved</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags><tag>vip</tag><tag>new-customer</tag></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3010</customer_id>
+    <customer_email>ivan.10@example.com</customer_email>
+    <customer_name>Ivan Petrenko</customer_name>
+    <subject>Export to Excel</subject>
+    <description>Feature request: please add support for exporting reports to Excel format.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>mobile-app</tag><tag>vip</tag></tags>
+    <metadata><source>api</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3011</customer_id>
+    <customer_email>maria.11@example.com</customer_email>
+    <customer_name>Maria Shevchenko</customer_name>
+    <subject>Bulk edit enhancement</subject>
+    <description>An enhancement idea: improve the bulk edit screen so we can change many records.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>mobile-app</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3012</customer_id>
+    <customer_email>mark.12@example.com</customer_email>
+    <customer_name>Mark Davis</customer_name>
+    <subject>Bug: totals wrong</subject>
+    <description>Bug in totals. Steps to reproduce: open cart, add 3 items. Expected 30, actual 27.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>web</tag><tag>eu</tag></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3013</customer_id>
+    <customer_email>john.13@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Regression in search</subject>
+    <description>Regression since v2.3: search returns nothing. Steps to reproduce: type any name.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3014</customer_id>
+    <customer_email>iryna.14@example.com</customer_email>
+    <customer_name>Iryna Tkachenko</customer_name>
+    <subject>Cosmetic typo on page</subject>
+    <description>Minor cosmetic issue: there is a typo in the footer text on the about page.</description>
+    <status>new</status>
+    <tags><tag>eu</tag></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3015</customer_id>
+    <customer_email>olena.15@example.com</customer_email>
+    <customer_name>Olena Koval</customer_name>
+    <subject>Security concern</subject>
+    <description>I noticed a security problem: the password is visible in the URL after login.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>chat</source><browser>Edge 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3016</customer_id>
+    <customer_email>iryna.16@example.com</customer_email>
+    <customer_name>Iryna Tkachenko</customer_name>
+    <subject>General feedback</subject>
+    <description>Thank you for the quick help last week, your team was very friendly and kind.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags><tag>web</tag><tag>vip</tag></tags>
+    <metadata><source>phone</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3017</customer_id>
+    <customer_email>john.17@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Question about office hours</subject>
+    <description>When is your support team available on weekends and public holidays?</description>
+    <status>in_progress</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>web</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3018</customer_id>
+    <customer_email>sofia.18@example.com</customer_email>
+    <customer_name>Sofia Melnyk</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I can't access my account after the password reset, login keeps failing.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Firefox 133</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3019</customer_id>
+    <customer_email>taras.19@example.com</customer_email>
+    <customer_name>Taras Bondar</customer_name>
+    <subject>2FA code not arriving</subject>
+    <description>The two-factor code never arrives by SMS so I cannot sign in. Important for my work.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>eu</tag><tag>web</tag></tags>
+    <metadata><source>chat</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3020</customer_id>
+    <customer_email>olena.20@example.com</customer_email>
+    <customer_name>Olena Koval</customer_name>
+    <subject>Locked out after update</subject>
+    <description>I am locked out of the account since yesterday, authentication fails every time.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>mobile-app</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3021</customer_id>
+    <customer_email>taras.21@example.com</customer_email>
+    <customer_name>Taras Bondar</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The desktop app crashes with an error right after the splash screen. Blocking our team.</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>web</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3022</customer_id>
+    <customer_email>ivan.22@example.com</customer_email>
+    <customer_name>Ivan Petrenko</customer_name>
+    <subject>Dashboard timeout</subject>
+    <description>The reports dashboard is very slow and ends with a timeout error most of the time.</description>
+    <status>new</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags><tag>new-customer</tag><tag>eu</tag></tags>
+    <metadata><source>phone</source><browser>Firefox 133</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3023</customer_id>
+    <customer_email>anna.23@example.com</customer_email>
+    <customer_name>Anna Lee</customer_name>
+    <subject>Production down</subject>
+    <description>Our production down since 10:00, API returns 500 error for every request. Critical!</description>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags></tags>
+    <metadata><source>chat</source><browser>Chrome 131</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3024</customer_id>
+    <customer_email>mark.24@example.com</customer_email>
+    <customer_name>Mark Davis</customer_name>
+    <subject>Refund request</subject>
+    <description>I was charged twice for the March subscription, please refund the duplicate payment.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag><tag>mobile-app</tag></tags>
+    <metadata><source>email</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3025</customer_id>
+    <customer_email>john.25@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Invoice missing VAT</subject>
+    <description>The invoice for last month has no VAT number, please send a corrected invoice ASAP.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3026</customer_id>
+    <customer_email>john.26@example.com</customer_email>
+    <customer_name>John Smith</customer_name>
+    <subject>Pricing question</subject>
+    <description>What is the price difference between plans? Need a receipt for each billing period.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.bohdan</assigned_to>
+    <tags></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3027</customer_id>
+    <customer_email>ivan.27@example.com</customer_email>
+    <customer_name>Ivan Petrenko</customer_name>
+    <subject>Dark mode suggestion</subject>
+    <description>Suggestion: it would be great to have a dark mode. Would be nice for night shifts.</description>
+    <status>resolved</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>new-customer</tag><tag>mobile-app</tag></tags>
+    <metadata><source>api</source><browser>Safari 18</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3028</customer_id>
+    <customer_email>taras.28@example.com</customer_email>
+    <customer_name>Taras Bondar</customer_name>
+    <subject>Export to Excel</subject>
+    <description>Feature request: please add support for exporting reports to Excel format.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>web</tag></tags>
+    <metadata><source>chat</source><browser>Chrome 131</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-3029</customer_id>
+    <customer_email>maria.29@example.com</customer_email>
+    <customer_name>Maria Shevchenko</customer_name>
+    <subject>Bulk edit enhancement</subject>
+    <description>An enhancement idea: improve the bulk edit screen so we can change many records.</description>
+    <status>new</status>
+    <tags><tag>web</tag></tags>
+    <metadata><source>phone</source><browser>Edge 131</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+</tickets>

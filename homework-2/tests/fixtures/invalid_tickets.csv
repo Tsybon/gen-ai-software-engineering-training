@@ -1,0 +1,7 @@
+customer_id,customer_email,customer_name,subject,description,status,assigned_to,tags,metadata_source,metadata_browser,metadata_device_type
+CUST-9000,david.0@example.com,David Brown,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,agent.anna,new-customer,email,Chrome 131,mobile
+CUST-9000,not-an-email,David Brown,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,agent.anna,new-customer,email,Chrome 131,mobile
+CUST-9000,david.0@example.com,David Brown,Can't access my account,too short,resolved,agent.anna,new-customer,email,Chrome 131,mobile
+CUST-9000,david.0@example.com,David Brown,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,"I can't access my account after the password reset, login keeps failing.",resolved,agent.anna,new-customer,email,Chrome 131,mobile
+CUST-9000,david.0@example.com,David Brown,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,agent.anna,new-customer,email,Chrome 131,mobile
+CUST-9000,david.0@example.com,David Brown,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,agent.anna,new-customer,email,Chrome 131,mobile

@@ -1,0 +1,51 @@
+customer_id,customer_email,customer_name,subject,description,status,assigned_to,tags,metadata_source,metadata_browser,metadata_device_type
+CUST-1000,maria.0@example.com,Maria Shevchenko,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,,vip,chat,Edge 131,mobile
+CUST-1001,sofia.1@example.com,Sofia Melnyk,2FA code not arriving,The two-factor code never arrives by SMS so I cannot sign in. Important for my work.,new,,vip,chat,Edge 131,tablet
+CUST-1002,olena.2@example.com,Olena Koval,Locked out after update,"I am locked out of the account since yesterday, authentication fails every time.",waiting_customer,agent.anna,new-customer;vip,api,Chrome 131,desktop
+CUST-1003,olena.3@example.com,Olena Koval,App crashes on startup,The desktop app crashes with an error right after the splash screen. Blocking our team.,resolved,,new-customer,chat,Chrome 131,tablet
+CUST-1004,john.4@example.com,John Smith,Dashboard timeout,The reports dashboard is very slow and ends with a timeout error most of the time.,waiting_customer,agent.anna,new-customer;eu,email,Firefox 133,mobile
+CUST-1005,anna.5@example.com,Anna Lee,Production down,"Our production down since 10:00, API returns 500 error for every request. Critical!",new,agent.anna,vip;new-customer,api,Chrome 131,tablet
+CUST-1006,taras.6@example.com,Taras Bondar,Refund request,"I was charged twice for the March subscription, please refund the duplicate payment.",resolved,agent.anna,new-customer;eu,api,Edge 131,tablet
+CUST-1007,sofia.7@example.com,Sofia Melnyk,Invoice missing VAT,"The invoice for last month has no VAT number, please send a corrected invoice ASAP.",resolved,,new-customer,chat,Edge 131,tablet
+CUST-1008,maria.8@example.com,Maria Shevchenko,Pricing question,What is the price difference between plans? Need a receipt for each billing period.,in_progress,agent.bohdan,eu;vip,chat,Chrome 131,desktop
+CUST-1009,iryna.9@example.com,Iryna Tkachenko,Dark mode suggestion,Suggestion: it would be great to have a dark mode. Would be nice for night shifts.,waiting_customer,agent.anna,vip,chat,Chrome 131,mobile
+CUST-1010,mark.10@example.com,Mark Davis,Export to Excel,Feature request: please add support for exporting reports to Excel format.,resolved,agent.bohdan,new-customer,email,Firefox 133,desktop
+CUST-1011,john.11@example.com,John Smith,Bulk edit enhancement,An enhancement idea: improve the bulk edit screen so we can change many records.,resolved,agent.bohdan,,chat,Safari 18,tablet
+CUST-1012,taras.12@example.com,Taras Bondar,Bug: totals wrong,"Bug in totals. Steps to reproduce: open cart, add 3 items. Expected 30, actual 27.",waiting_customer,agent.anna,web;vip,chat,Firefox 133,tablet
+CUST-1013,iryna.13@example.com,Iryna Tkachenko,Regression in search,Regression since v2.3: search returns nothing. Steps to reproduce: type any name.,new,agent.anna,,chat,Safari 18,tablet
+CUST-1014,iryna.14@example.com,Iryna Tkachenko,Cosmetic typo on page,Minor cosmetic issue: there is a typo in the footer text on the about page.,new,agent.bohdan,mobile-app,api,Edge 131,mobile
+CUST-1015,olena.15@example.com,Olena Koval,Security concern,I noticed a security problem: the password is visible in the URL after login.,resolved,agent.bohdan,web;eu,chat,Chrome 131,desktop
+CUST-1016,maria.16@example.com,Maria Shevchenko,General feedback,"Thank you for the quick help last week, your team was very friendly and kind.",resolved,agent.bohdan,,web_form,Safari 18,desktop
+CUST-1017,ivan.17@example.com,Ivan Petrenko,Question about office hours,When is your support team available on weekends and public holidays?,new,,vip,api,Firefox 133,mobile
+CUST-1018,ivan.18@example.com,Ivan Petrenko,Can't access my account,"I can't access my account after the password reset, login keeps failing.",resolved,,eu,web_form,Firefox 133,desktop
+CUST-1019,anna.19@example.com,Anna Lee,2FA code not arriving,The two-factor code never arrives by SMS so I cannot sign in. Important for my work.,resolved,,eu;web,chat,Safari 18,mobile
+CUST-1020,david.20@example.com,David Brown,Locked out after update,"I am locked out of the account since yesterday, authentication fails every time.",new,,mobile-app,api,Edge 131,desktop
+CUST-1021,anna.21@example.com,Anna Lee,App crashes on startup,The desktop app crashes with an error right after the splash screen. Blocking our team.,new,agent.anna,web;new-customer,phone,Edge 131,desktop
+CUST-1022,john.22@example.com,John Smith,Dashboard timeout,The reports dashboard is very slow and ends with a timeout error most of the time.,new,agent.anna,,web_form,Firefox 133,mobile
+CUST-1023,iryna.23@example.com,Iryna Tkachenko,Production down,"Our production down since 10:00, API returns 500 error for every request. Critical!",waiting_customer,agent.bohdan,,phone,Edge 131,desktop
+CUST-1024,iryna.24@example.com,Iryna Tkachenko,Refund request,"I was charged twice for the March subscription, please refund the duplicate payment.",new,agent.anna,web;eu,chat,Chrome 131,tablet
+CUST-1025,anna.25@example.com,Anna Lee,Invoice missing VAT,"The invoice for last month has no VAT number, please send a corrected invoice ASAP.",new,,,api,Chrome 131,desktop
+CUST-1026,anna.26@example.com,Anna Lee,Pricing question,What is the price difference between plans? Need a receipt for each billing period.,in_progress,agent.bohdan,,chat,Safari 18,desktop
+CUST-1027,olena.27@example.com,Olena Koval,Dark mode suggestion,Suggestion: it would be great to have a dark mode. Would be nice for night shifts.,resolved,,new-customer;mobile-app,email,Chrome 131,mobile
+CUST-1028,john.28@example.com,John Smith,Export to Excel,Feature request: please add support for exporting reports to Excel format.,in_progress,,,phone,Edge 131,tablet
+CUST-1029,john.29@example.com,John Smith,Bulk edit enhancement,An enhancement idea: improve the bulk edit screen so we can change many records.,waiting_customer,,mobile-app;eu,phone,Edge 131,desktop
+CUST-1030,taras.30@example.com,Taras Bondar,Bug: totals wrong,"Bug in totals. Steps to reproduce: open cart, add 3 items. Expected 30, actual 27.",resolved,agent.anna,vip,email,Firefox 133,mobile
+CUST-1031,mark.31@example.com,Mark Davis,Regression in search,Regression since v2.3: search returns nothing. Steps to reproduce: type any name.,new,agent.anna,new-customer,api,Chrome 131,mobile
+CUST-1032,iryna.32@example.com,Iryna Tkachenko,Cosmetic typo on page,Minor cosmetic issue: there is a typo in the footer text on the about page.,in_progress,agent.bohdan,mobile-app;new-customer,web_form,Chrome 131,desktop
+CUST-1033,maria.33@example.com,Maria Shevchenko,Security concern,I noticed a security problem: the password is visible in the URL after login.,new,,new-customer;eu,api,Safari 18,mobile
+CUST-1034,taras.34@example.com,Taras Bondar,General feedback,"Thank you for the quick help last week, your team was very friendly and kind.",in_progress,,new-customer,phone,Edge 131,desktop
+CUST-1035,mark.35@example.com,Mark Davis,Question about office hours,When is your support team available on weekends and public holidays?,resolved,,vip,chat,Chrome 131,mobile
+CUST-1036,maria.36@example.com,Maria Shevchenko,Can't access my account,"I can't access my account after the password reset, login keeps failing.",new,agent.anna,,phone,Edge 131,desktop
+CUST-1037,mark.37@example.com,Mark Davis,2FA code not arriving,The two-factor code never arrives by SMS so I cannot sign in. Important for my work.,resolved,,vip;eu,api,Safari 18,tablet
+CUST-1038,iryna.38@example.com,Iryna Tkachenko,Locked out after update,"I am locked out of the account since yesterday, authentication fails every time.",new,agent.anna,vip,web_form,Safari 18,desktop
+CUST-1039,mark.39@example.com,Mark Davis,App crashes on startup,The desktop app crashes with an error right after the splash screen. Blocking our team.,new,,vip,web_form,Firefox 133,desktop
+CUST-1040,mark.40@example.com,Mark Davis,Dashboard timeout,The reports dashboard is very slow and ends with a timeout error most of the time.,waiting_customer,,,chat,Firefox 133,tablet
+CUST-1041,john.41@example.com,John Smith,Production down,"Our production down since 10:00, API returns 500 error for every request. Critical!",new,agent.bohdan,,chat,Edge 131,tablet
+CUST-1042,anna.42@example.com,Anna Lee,Refund request,"I was charged twice for the March subscription, please refund the duplicate payment.",resolved,agent.anna,mobile-app;eu,web_form,Firefox 133,tablet
+CUST-1043,taras.43@example.com,Taras Bondar,Invoice missing VAT,"The invoice for last month has no VAT number, please send a corrected invoice ASAP.",new,,,api,Safari 18,mobile
+CUST-1044,sofia.44@example.com,Sofia Melnyk,Pricing question,What is the price difference between plans? Need a receipt for each billing period.,in_progress,agent.anna,,web_form,Safari 18,tablet
+CUST-1045,david.45@example.com,David Brown,Dark mode suggestion,Suggestion: it would be great to have a dark mode. Would be nice for night shifts.,new,agent.anna,,phone,Edge 131,tablet
+CUST-1046,taras.46@example.com,Taras Bondar,Export to Excel,Feature request: please add support for exporting reports to Excel format.,in_progress,,new-customer;eu,email,Firefox 133,mobile
+CUST-1047,ivan.47@example.com,Ivan Petrenko,Bulk edit enhancement,An enhancement idea: improve the bulk edit screen so we can change many records.,in_progress,,vip,phone,Safari 18,desktop
+CUST-1048,sofia.48@example.com,Sofia Melnyk,Bug: totals wrong,"Bug in totals. Steps to reproduce: open cart, add 3 items. Expected 30, actual 27.",in_progress,,new-customer,api,Safari 18,desktop
+CUST-1049,taras.49@example.com,Taras Bondar,Regression in search,Regression since v2.3: search returns nothing. Steps to reproduce: type any name.,new,agent.bohdan,web;vip,email,Firefox 133,desktop

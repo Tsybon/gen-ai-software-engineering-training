@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+docs/coverage/
+.playwright-mcp/
+# claude-mem local database lives in ~/.claude-mem (never commit it)
+.claude-mem/
+.env
+.impeccable/
